@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <p class="subtitle">TEAM MANAGEMENT</p>
+                <h1>Team Availability</h1>
+                <p class="description">Manage your team's availability in one place.</p>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-label">Available Members</span>
+                <h2 id="available-count">0</h2>
+                <span class="summary-total" id="total-count">Loading team...</span>
+            </div>
+        </header>
+
+        <section class="team-section">
+            <div class="section-heading">
+                <h2>Team Members</h2>
+                <span id="team-status">Loading...</span>
+            </div>
+
+            <div id="members-container" class="members-grid">
+                <!-- Member cards will be displayed here -->
+            </div>
+
+            <p id="error-message" class="error-message" role="alert"></p>
+        </section>
+
+        <footer>
+            <p>Team Availability Tracker | Powered by Flask & SQLite</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
